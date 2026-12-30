@@ -1,0 +1,21 @@
+{
+  "name": "佐宝的皮卡丘英语能量站 · 新译林四上",
+  "short_name": "佐宝皮卡丘站",
+  "description": "小学四年级新译林版四上（U1–U8）皮卡丘主题英语错因纠正、开源英音听写与电力奖励平台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fefce8",
+  "theme_color": "#facc15",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
